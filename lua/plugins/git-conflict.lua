@@ -1,6 +1,7 @@
 return {
   "akinsho/git-conflict.nvim",
   version = "*",
+  event = "LazyFile",
   keys = {
     { "<leader>gCo", "<cmd>GitConflictChooseOurs<cr>", desc = "Select the current changes" },
     { "<leader>gCt", "<cmd>GitConflictChooseTheirs<cr>", desc = "Select the incoming changes" },
