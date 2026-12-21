@@ -13,7 +13,7 @@ return {
       },
       servers = {
         hyprls = {
-          filetypes = { "hyprlang", "*.hl", "hypr*.conf", ".config/hypr/*.conf", ".config/hypr/**/*.conf" },
+          filetypes = { "hyprlang" },
         },
         tailwindcss = {
           filetypes_include = { "vue" },
@@ -29,7 +29,7 @@ return {
         },
         tinymist = {
           cmd_env = {
-            TINYMIST_LOG = "warn,tinymist=warn",
+            TINYMIST_LOG = "error",
           },
           settings = {
             -- Configure formatting and wrapping here
