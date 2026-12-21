@@ -67,6 +67,15 @@ return {
         typos_lsp = {
           enabled = false,
         },
+        oxlint = {
+          mason = false,
+          settings = {
+            fixKind = "all",
+          },
+        },
+        oxfmt = {
+          enabled = false,
+        },
         tinymist = {
           cmd_env = {
             TINYMIST_LOG = "warn,tinymist=warn",
