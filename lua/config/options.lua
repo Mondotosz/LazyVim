@@ -5,7 +5,7 @@ vim.opt.scrolloff = 10
 vim.opt.spell = false
 vim.opt.spelllang = { "en", "fr" }
 vim.opt.colorcolumn = "80"
-vim.lsp.log.set_level("OFF")
+vim.lsp.log.set_level("ERROR")
 vim.g.snacks_animate = false
 vim.opt.mouse = ""
 vim.filetype.add({
@@ -13,3 +13,4 @@ vim.filetype.add({
     sage = "python",
   },
 })
+vim.opt.exrc = true

@@ -68,6 +68,9 @@ return {
           enabled = false,
         },
         tinymist = {
+          cmd_env = {
+            TINYMIST_LOG = "warn,tinymist=warn",
+          },
           settings = {
             -- Configure formatting and wrapping here
             formatterMode = "typstyle", -- or "typst-fmt"
